@@ -251,7 +251,7 @@ By combining customer, account, transaction, branch, and loan data, the project 
 
 ## **Author**
 
-**Deep Gaikwad**
+Vaibhav Kumar
 
 **Aspiring Data Analyst**
 
